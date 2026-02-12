@@ -27,8 +27,16 @@ body {
   background-color: #ddd;
   color: black;
 }
-.pra{
-  background-color: bisque;
-  color:black;
-
+.pra img {
+ width: 100px;
+ height: auto;
+margin: 30px;
+}
+.pra img:hover{
+  transform: scale(1.2);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+/* .box img{ */
+    width: 200px;
+    transition: 0.4s ease;
 }
