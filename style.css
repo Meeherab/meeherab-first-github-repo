@@ -9,7 +9,8 @@ body {
 }
 #nave-menu {
   overflow: hidden;
-  background-color: #868484;
+  background-color: #d24040;
+
 }
 #nave-menu a {
   float: left;
@@ -25,4 +26,9 @@ body {
 #nave-menu a:hover {
   background-color: #ddd;
   color: black;
+}
+.pra{
+  background-color: bisque;
+  color:black;
+
 }
